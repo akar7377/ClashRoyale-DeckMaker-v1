@@ -1,0 +1,1709 @@
+{
+    "Hog Rider":{
+        "primary_role":"win_condition",
+        "secondary_roles":[
+            "bridge_rush"
+        ],
+        "elixir": 4,
+        "target_air": false,
+        "type":"troop",
+        "rarity":"rare",
+        "can_evolve":false,
+        "can_hero":false
+    },
+
+    "Giant":{
+        "primary_role":"win_condition",
+        "secondary_roles":[
+            "tank"
+        ],
+        "elixir":5,
+        "target_air": false,
+        "type":"troop",
+        "rarity":"rare",
+        "can_evolve":false,
+        "can_hero":true       
+    },
+
+    "Skeleton Barrel":{
+        "primary_role":"win_condition",
+        "secondary_roles":[
+            "bridge_rush",
+            "flying",
+            "swarm"
+        ],
+        "elixir":3,
+        "target_air": false,
+        "type":"troop",
+        "rarity":"common",
+        "can_evolve":true,
+        "can_hero":false       
+    },
+
+    "Mortar":{
+        "primary_role":"win_condition",
+        "secondary_roles":[
+            "range",
+            "splash"
+        ],
+        "elixir":4,
+        "target_air": false,
+        "type":"building",
+        "rarity":"common",
+        "can_evolve":true,
+        "can_hero":false  
+    },
+
+    "Royal Giant":{
+        "primary_role":"win_condition",
+        "secondary_roles":[
+            "tank",
+            "range"
+        ],
+        "elixir":6,
+        "target_air": false,
+        "type":"troop",
+        "rarity":"common",
+        "can_evolve":true,
+        "can_hero":false      
+    },
+
+    "Elixir Golem":{
+        "primary_role":"win_condition",
+        "secondary_roles":[
+            "tank"
+        ],
+        "elixir":3,
+        "target_air": false,
+        "type":"troop",
+        "rarity":"rare",
+        "can_evolve":false,
+        "can_hero":false   
+    },
+
+    "Battle Ram":{
+        "primary_role":"win_condition",
+        "secondary_roles":[
+            "bridge_rush"
+        ],
+        "elixir":4,
+        "target_air": false,
+        "type":"troop",
+        "rarity":"rare",
+        "can_evolve":true,
+        "can_hero":false       
+    },
+
+    "Royal Hogs":{
+        "primary_role":"win_condition",
+        "secondary_roles":[
+            "bridge_rush",
+            "swarm"
+        ],
+        "elixir":5,
+        "target_air": false,
+        "type":"troop",
+        "rarity":"rare",
+        "can_evolve":true,
+        "can_hero":false       
+    },
+
+    "Three Musketeers":{
+        "primary_role":"win_condition",
+        "secondary_roles":[
+            "tank_killer",
+            "range",
+            "air_target"
+        ],
+        "elixir":9,
+        "target_air": true,
+        "type":"troop",
+        "rarity":"rare",
+        "can_evolve":false,
+        "can_hero":false       
+    },
+
+    "Wall Breakers":{
+        "primary_role":"win_condition",
+        "secondary_roles":[
+            "cycle",
+            "bridge_rush"
+        ],
+        "elixir":2,
+        "target_air": false,
+        "type":"troop",
+        "rarity":"epic",
+        "can_evolve":true,
+        "can_hero":false       
+    },
+
+    "Goblin Barrel":{
+        "primary_role":"win_condition",
+        "secondary_roles":[
+            "swarm",
+            "bridge_rush"
+        ],
+        "elixir":3,
+        "target_air": false,
+        "type":"spell",
+        "rarity":"epic",
+        "can_evolve":true,
+        "can_hero":false       
+    },
+
+    "Goblin Drill":{
+        "primary_role":"win_condition",
+        "secondary_roles":[
+            "spawner"
+        ],
+        "elixir":4,
+        "target_air": false,
+        "type":"building",
+        "rarity":"epic",
+        "can_evolve":true,
+        "can_hero":false       
+    },
+
+    "Goblin Giant":{
+        "primary_role":"win_condition",
+        "secondary_roles":[
+            "tank",
+            "air_target"
+        ],
+        "elixir":6,
+        "target_air": true,
+        "type":"troop",
+        "rarity":"epic",
+        "can_evolve":true,
+        "can_hero":false       
+    },
+
+    "X-Bow":{
+        "primary_role":"win_condition",
+        "secondary_roles":[
+            "range"
+        ],
+        "elixir":6,
+        "target_air": false,
+        "type":"building",
+        "rarity":"epic",
+        "can_evolve":false,
+        "can_hero":false       
+    },
+
+    "Eletro Giant":{
+        "primary_role":"win_condition",
+        "secondary_roles":[
+            "tank",
+            "stun",
+            "air_target"
+        ],
+        "elixir":7,
+        "target_air": true,
+        "type":"troop",
+        "rarity":"epic",
+        "can_evolve":false,
+        "can_hero":false       
+    },
+
+    "Golem":{
+        "primary_role":"win_condition",
+        "secondary_roles":[
+            "tank"
+        ],
+        "elixir":8,
+        "target_air": false,
+        "type":"troop",
+        "rarity":"epic",
+        "can_evolve":false,
+        "can_hero":false       
+    },
+
+    "Miner":{
+        "primary_role":"win_condition",
+        "secondary_roles":[
+            "mini_tank"
+        ],
+        "elixir":3,
+        "target_air": false,
+        "type":"troop",
+        "rarity":"legendary",
+        "can_evolve":false,
+        "can_hero":false       
+    },
+
+    "Ram Rider":{
+        "primary_role":"win_condition",
+        "secondary_roles":[
+            "bridge_rush",
+            "air_target"
+        ],
+        "elixir":5,
+        "target_air": true,
+        "type":"troop",
+        "rarity":"legendary",
+        "can_evolve":false,
+        "can_hero":false       
+    },
+
+    "Graveyard":{
+        "primary_role":"win_condition",
+        "secondary_roles":[
+            "swarm",
+            "spawner"
+        ],
+        "elixir":5,
+        "target_air": false,
+        "type":"spell",
+        "rarity":"legendary",
+        "can_evolve":false,
+        "can_hero":false       
+    },
+
+    "Lava Hound":{
+        "primary_role":"win_condition",
+        "secondary_roles":[
+            "tank",
+            "flying",
+            "air_target"
+        ],
+        "elixir":7,
+        "target_air": true,
+        "type":"troop",
+        "rarity":"legendary",
+        "can_evolve":false,
+        "can_hero":false       
+    },
+
+    "Suspicious Bush":{
+        "primary_role":"win_condition",
+        "secondary_roles":[
+            "cycle",
+            "bridge_rush"
+        ],
+        "elixir":2,
+        "target_air": false,
+        "type":"troop",
+        "rarity":"rare",
+        "can_evolve":false,
+        "can_hero":false       
+    },
+
+    "Balloon":{
+        "primary_role":"win_condition",
+        "secondary_roles":[
+            "flying",
+            "bridge_rush"
+        ],
+        "elixir":5,
+        "target_air": false,
+        "type":"troop",
+        "rarity":"epic",
+        "can_evolve":false,
+        "can_hero":true       
+    },
+
+
+
+    "Canon":{
+        "primary_role":"building",
+        "secondary_roles":[
+            "range"
+        ],
+        "elixir":3,
+        "target_air": false,
+        "type":"building",
+        "rarity":"common",
+        "can_evolve":true,
+        "can_hero":false
+    },
+
+    "Barbarian Hut":{
+        "primary_role":"building",
+        "secondary_roles":[
+            "tank_killer",
+            "spawner"
+        ],
+        "elixir":6,
+        "target_air": false,
+        "type":"building",
+        "rarity":"rare",
+        "can_evolve":false,
+        "can_hero":false
+    },
+
+    "Tesla":{
+        "primary_role":"building",
+        "secondary_roles":[
+            "range",
+            "air_target"
+        ],
+        "elixir":4,
+        "target_air": true,
+        "type":"building",
+        "rarity":"common",
+        "can_evolve":true,
+        "can_hero":false
+    },
+
+    "Tombstone":{
+        "primary_role":"building",
+        "secondary_roles":[
+            "spawner",
+            "swarm"
+        ],
+        "elixir":3,
+        "target_air": false,
+        "type":"building",
+        "rarity":"rare",
+        "can_evolve":false,
+        "can_hero":true
+    },
+
+    "Goblin Cage":{
+        "primary_role":"building",
+        "secondary_roles":[
+            "mini_tank"
+        ],
+        "elixir":4,
+        "target_air": false,
+        "type":"building",
+        "rarity":"rare",
+        "can_evolve":true,
+        "can_hero":false
+    },
+
+    "Goblin Hut":{
+        "primary_role":"building",
+        "secondary_roles":[
+            "spawner",
+            "air_target",
+            "swarm"
+        ],
+        "elixir":4,
+        "target_air": true,
+        "type":"building",
+        "rarity":"rare",
+        "can_evolve":false,
+        "can_hero":false
+    },
+
+    "Bomb Tower":{
+        "primary_role":"building",
+        "secondary_roles":[
+            "range",
+            "splash"
+        ],
+        "elixir":4,
+        "target_air": false,
+        "type":"building",
+        "rarity":"rare",
+        "can_evolve":false,
+        "can_hero":false
+    },
+
+    "Inferno Tower":{
+        "primary_role":"building",
+        "secondary_roles":[
+            "range",
+            "air_target",
+            "tank_killer"
+        ],
+        "elixir":3,
+        "target_air": false,
+        "type":"building",
+        "rarity":"rare",
+        "can_evolve":false,
+        "can_hero":false
+    },
+
+    
+    "Archers":{
+        "primary_role":"tank_killer" ,
+        "secondary_roles":[
+            "air_target",
+            "range"
+        ],
+        "elixir":3,
+        "target_air": true,
+        "type":"troop",
+        "rarity":"common",
+        "can_evolve":true,
+        "can_hero":false
+    },
+
+    "Knight":{
+        "primary_role":"mini_tank" ,
+        "secondary_roles":[
+        ],
+        "elixir":3,
+        "target_air": false,
+        "type":"troop",
+        "rarity":"common",
+        "can_evolve":true,
+        "can_hero":true
+    },
+
+    "Firecracker":{
+        "primary_role":"splash" ,
+        "secondary_roles":[
+            "air_target",
+            "range"
+        ],
+        "elixir":3,
+        "target_air": true,
+        "type":"troop",
+        "rarity":"common",
+        "can_evolve":true,
+        "can_hero":false
+    },
+
+    "Mega Minion":{
+        "primary_role":"mini_tank" ,
+        "secondary_roles":[
+            "flying",
+            "tank_killer",
+            "air_target",
+            "range"
+        ],
+        "elixir":3,
+        "target_air": true,
+        "type":"troop",
+        "rarity":"rare",
+        "can_evolve":false,
+        "can_hero":true
+    },
+
+    "Dart Goblin":{
+        "primary_role":"tank_killer",
+        "secondary_roles":[
+            "bridge_rush",
+            "air_target",
+            "range"
+        ],
+        "elixir":3,
+        "target_air": true,
+        "type":"troop",
+        "rarity":"rare",
+        "can_evolve":true,
+        "can_hero":false
+    },
+
+    "Princess":{
+        "primary_role":"splash" ,
+        "secondary_roles":[
+            "win_condition",
+            "range",
+            "air_target"
+        ],
+        "elixir":3,
+        "target_air": true,
+        "type":"troop",
+        "rarity":"legendary",
+        "can_evolve":false,
+        "can_hero":true
+    },
+
+    "Tce Wizard":{
+        "primary_role":"stun" ,
+        "secondary_roles":[
+            "range",
+            "air_target",
+            "splash"
+        ],
+        "elixir":3,
+        "target_air": true,
+        "type":"troop",
+        "rarity":"legendary",
+        "can_evolve":false,
+        "can_hero":false
+    },
+
+    "Royal Ghost":{
+        "primary_role":"mini_tank" ,
+        "secondary_roles":[
+            "bridge_rush",
+            "splash"
+        ],
+        "elixir":3,
+        "target_air": false,
+        "type":"troop",
+        "rarity":"legendary",
+        "can_evolve":true,
+        "can_hero":false
+    },
+
+    "Fisherman":{
+        "primary_role":"mini_tank" ,
+        "secondary_roles":[
+            "range",
+            "tank_killer"
+        ],
+        "elixir":3,
+        "target_air": false,
+        "type":"troop",
+        "rarity":"legendary",
+        "can_evolve":false,
+        "can_hero":false
+    },
+
+    "Bandit":{
+        "primary_role":"mini_tank" ,
+        "secondary_roles":[
+            "bridge_rush",
+            "tank_killer"
+        ],
+        "elixir":3,
+        "target_air": false,
+        "type":"troop",
+        "rarity":"legendary",
+        "can_evolve":false,
+        "can_hero":false
+    },
+
+    "Little Prince":{
+        "primary_role":"tank_killer" ,
+        "secondary_roles":[
+            "air_target",
+            "range",
+            "mini_tank"
+        ],
+        "elixir":3,
+        "target_air": true,
+        "type":"champion",
+        "rarity":"champion",
+        "can_evolve":false,
+        "can_hero":true
+    },
+
+    "Baby Dragon":{
+        "primary_role":"splash",
+        "secondary_roles":[
+            "mini_tank",
+            "range",
+            "flying",
+            "air_target"
+        ],
+        "elixir":4,
+        "target_air": true,
+        "type":"troop",
+        "rarity":"epic",
+        "can_evolve":true,
+        "can_hero":false
+    },
+
+    "Skeleton Dragons":{
+        "primary_role":"splash",
+        "secondary_roles":[
+            "range",
+            "flying",
+            "air_target"
+        ],
+        "elixir":4,
+        "target_air": true,
+        "type":"troop",
+        "rarity":"common",
+        "can_evolve":false,
+        "can_hero":false
+    },
+
+    "Mini Pekka":{
+        "primary_role":"tank_killer",
+        "secondary_roles":[
+            "mini_tank"
+        ],
+        "elixir":4,
+        "target_air": false,
+        "type":"troop",
+        "rarity":"rare",
+        "can_evolve":false,
+        "can_hero":true
+    },
+
+    "Flying Machine":{
+        "primary_role":"tank_killer",
+        "secondary_roles":[
+            "range",
+            "flying",
+            "air_target"
+        ],
+        "elixir":4,
+        "target_air": true,
+        "type":"troop",
+        "rarity":"rare",
+        "can_evolve":false,
+        "can_hero":false
+    },
+
+    "Battle Healer":{
+        "primary_role":"mini_tank",
+        "secondary_roles":[
+        ],
+        "elixir":4,
+        "target_air": false,
+        "type":"troop",
+        "rarity":"rare",
+        "can_evolve":false,
+        "can_hero":false
+    },
+
+    "Furnace":{
+        "primary_role":"splash",
+        "secondary_roles":[
+            "spawner",
+            "range",
+            "air_target"
+        ],
+        "elixir":4,
+        "target_air": true,
+        "type":"troop",
+        "rarity":"rare",
+        "can_evolve":true,
+        "can_hero":false
+    },
+
+    "Zappies":{
+        "primary_role":"stun",
+        "secondary_roles":[
+            "range",
+            "air_target",
+            "tank_killer"
+        ],
+        "elixir":4,
+        "target_air": true,
+        "type":"troop",
+        "rarity":"rare",
+        "can_evolve":false,
+        "can_hero":false
+    },
+
+    "Goblin Demolisher":{
+        "primary_role":"splash",
+        "secondary_roles":[
+            "range",
+            "mini_tank"
+        ],
+        "elixir":4,
+        "target_air": false,
+        "type":"troop",
+        "rarity":"rare",
+        "can_evolve":false,
+        "can_hero":false
+    },
+
+    "Dark Prince":{
+        "primary_role":"mini_tank",
+        "secondary_roles":[
+            "splash",
+            "tank_killer",
+            "bridge_rush"
+        ],
+        "elixir":4,
+        "target_air": false,
+        "type":"troop",
+        "rarity":"epic",
+        "can_evolve":false,
+        "can_hero":true
+    },
+
+    "Hunter":{
+        "primary_role":"tank_killer",
+        "secondary_roles":[
+            "air_target",
+            "range"
+        ],
+        "elixir":4,
+        "target_air": true,
+        "type":"troop",
+        "rarity":"epic",
+        "can_evolve":true,
+        "can_hero":false
+    },
+
+    "Electro Wizard":{
+        "primary_role":"stun",
+        "secondary_roles":[
+            "air_target",
+            "range"
+        ],
+        "elixir":4,
+        "target_air": true,
+        "type":"troop",
+        "rarity":"legendary",
+        "can_evolve":false,
+        "can_hero":false
+    },
+
+    "Inferno Dragon":{
+        "primary_role":"tank_killer",
+        "secondary_roles":[
+            "flying",
+            "range",
+            "air_target"
+        ],
+        "elixir":4,
+        "target_air": true,
+        "type":"troop",
+        "rarity":"legendary",
+        "can_evolve":true,
+        "can_hero":false
+    },
+
+    "Pheonix":{
+        "primary_role":"mini_tank",
+        "secondary_roles":[
+            "tank_killer",
+            "flying",
+            "air_target"
+        ],
+        "elixir":4,
+        "target_air": true,
+        "type":"troop",
+        "rarity":"legendary",
+        "can_evolve":false,
+        "can_hero":false
+    },
+
+    "Magic Archer":{
+        "primary_role":"splash",
+        "secondary_roles":[
+            "win_condition",
+            "range",
+            "air_target"
+        ],
+        "elixir":4,
+        "target_air": true,
+        "type":"troop",
+        "rarity":"legendary",
+        "can_evolve":false,
+        "can_hero":true
+    },
+
+    "Lumberjack":{
+        "primary_role":"mini_tank",
+        "secondary_roles":[
+            "tank_killer",
+            "small_spell",
+            "bridge_rush"
+        ],
+        "elixir":4,
+        "target_air": false,
+        "type":"troop",
+        "rarity":"legendary",
+        "can_evolve":true,
+        "can_hero":false
+    },
+
+    "Night Witch":{
+        "primary_role":"tank_killer",
+        "secondary_roles":[
+            "mini_tank",
+            "spawner",
+            "air_target"
+        ],
+        "elixir":4,
+        "target_air": true,
+        "type":"troop",
+        "rarity":"legendary",
+        "can_evolve":false,
+        "can_hero":false
+    },
+
+    "Mother Witch":{
+        "primary_role":"splash",
+        "secondary_roles":[
+            "spawner",
+            "range",
+            "air_target"
+        ],
+        "elixir":4,
+        "target_air": true,
+        "type":"troop",
+        "rarity":"legendary",
+        "can_evolve":false,
+        "can_hero":false
+    },
+
+    "Musketeer":{
+        "primary_role":"tank_killer",
+        "secondary_roles":[
+            "range"   ,
+            "air_target"
+        ],
+        "elixir":4,
+        "target_air": true,
+        "type":"troop",
+        "rarity":"rare",
+        "can_evolve":true,
+        "can_hero":true
+    },
+
+    "Valkyrie":{
+        "primary_role": "mini_tank",
+        "secondary_roles":[
+            "splash"
+        ],
+        "elixir":4,
+        "target_air": false,
+        "type":"troop",
+        "rarity":"rare",
+        "can_evolve":true,
+        "can_hero":false
+    },
+
+    "Golden Knight":{
+        "primary_role":"mini_tank",
+        "secondary_roles":[
+            "tank_killer",
+            "bridge_rush"
+        ],
+        "elixir":4,
+        "target_air": false,
+        "type":"champion",
+        "rarity":"champion",
+        "can_evolve":false,
+        "can_hero":true
+    },
+
+    "Skeleton King":{
+        "primary_role":"mini_tank",
+        "secondary_roles":[
+            "tank_killer",
+            "splash",
+            "spawner"
+        ],
+        "elixir":4,
+        "target_air": false,
+        "type":"champion",
+        "rarity":"champion",
+        "can_evolve":false,
+        "can_hero":true
+    },
+
+    "Mighty Miner":{
+        "primary_role":"tank_killer",
+        "secondary_roles":[
+            "mini_tank"
+        ],
+        "elixir":4,
+        "target_air": false,
+        "type":"champion",
+        "rarity":"champion",
+        "can_evolve":false,
+        "can_hero":true
+    },
+
+    "Barbarian":{
+        "primary_role": "tank_killer",
+        "secondary_roles":[
+            "mini_tank",
+            "swarm"
+        ],
+        "elixir":5,
+        "target_air": false,
+        "type":"troop",
+        "rarity":"common",
+        "can_evolve":true,
+        "can_hero":false
+    },
+
+    "Rascals":{
+        "primary_role": "tank_killer",
+        "secondary_roles":[
+            "mini_tank",
+            "swarm",
+            "air_target",
+            "range"
+        ],
+        "elixir":5,
+        "target_air": true,
+        "type":"troop",
+        "rarity":"common",
+        "can_evolve":false,
+        "can_hero":false
+    },
+
+    "Wizard":{
+        "primary_role": "splash",
+        "secondary_roles":[
+            "tank_killer",
+            "range",
+            "air_target"
+        ],
+        "elixir":5,
+        "target_air": true,
+        "type":"troop",
+        "rarity":"rare",
+        "can_evolve":true,
+        "can_hero":true
+    },
+
+    "Witch":{
+        "primary_role": "tank_killer",
+        "secondary_roles":[
+            "spawner",
+            "splash",
+            "air_target",
+            "range"
+        ],
+        "elixir":5,
+        "target_air": true,
+        "type":"troop",
+        "rarity":"epic",
+        "can_evolve":true,
+        "can_hero":false
+    },
+
+    "Prince":{
+        "primary_role": "mini_tank",
+        "secondary_roles":[
+            "tank_killer",
+            "bridge_rush"
+        ],
+        "elixir":5,
+        "target_air": false,
+        "type":"troop",
+        "rarity":"epic",
+        "can_evolve":false,
+        "can_hero":false
+    },
+
+    "Electro Dragon":{
+        "primary_role": "stun",
+        "secondary_roles":[
+            "air_target",
+            "flying",
+            "range",
+            "splash"
+        ],
+        "elixir":5,
+        "target_air": true,
+        "type":"troop",
+        "rarity":"epic",
+        "can_evolve":true,
+        "can_hero":false
+    },
+
+    "Bowler":{
+        "primary_role": "splash",
+        "secondary_roles":[
+            "mini_tank",
+            "range"
+        ],
+        "elixir":5,
+        "target_air": false,
+        "type":"troop",
+        "rarity":"epic",
+        "can_evolve":false,
+        "can_hero":true
+    },
+
+    "Executioner":{
+        "primary_role": "splash",
+        "secondary_roles":[
+            "mini_tank",
+            "range",
+            "air_target"
+        ],
+        "elixir":5,
+        "target_air": true,
+        "type":"troop",
+        "rarity":"epic",
+        "can_evolve":true,
+        "can_hero":false
+    },
+
+    "Goblin Machine":{
+        "primary_role": "mini_tank",
+        "secondary_roles":[
+            "splash",
+            "air_target"
+        ],
+        "elixir":5,
+        "target_air": true,
+        "type":"troop",
+        "rarity":"legendary",
+        "can_evolve":false,
+        "can_hero":false
+    },
+
+    "Archer Queen":{
+        "primary_role": "tank_killer",
+        "secondary_roles":[
+            "range",
+            "air_target",
+            "win_condition"
+        ],
+        "elixir":5,
+        "target_air": true,
+        "type":"champion",
+        "rarity":"champion",
+        "can_evolve":false,
+        "can_hero":true
+    },
+
+    "Goblinstein":{
+        "primary_role": "stun",
+        "secondary_roles":[
+            "range",
+            "air_target",
+            "tank"
+        ],
+        "elixir":5,
+        "target_air": true,
+        "type":"champion",
+        "rarity":"champion",
+        "can_evolve":false,
+        "can_hero":true
+    },
+
+    "Monk":{
+        "primary_role": "mini_tank",
+        "secondary_roles":[
+            "stun"
+        ],
+        "elixir":5,
+        "target_air": false,
+        "type":"champion",
+        "rarity":"champion",
+        "can_evolve":false,
+        "can_hero":true
+    },
+
+
+    "Elite Barbarians":{
+        "primary_role": "tank_killer",
+        "secondary_roles":[
+            "mini_tank",
+            "bridge_rush",
+            "win_condition"
+        ],
+        "elixir":6,
+        "target_air": false,
+        "type":"troop",
+        "rarity":"common",
+        "can_evolve":false,
+        "can_hero":false
+    },
+
+    "Giant Skeleton":{
+        "primary_role": "tank_killer",
+        "secondary_roles":[
+            "tank",
+            "win_condition"
+        ],
+        "elixir":6,
+        "target_air": false,
+        "type":"troop",
+        "rarity":"epic",
+        "can_evolve":false,
+        "can_hero":false
+    },
+
+    "Sparky":{
+        "primary_role": "tank_killer",
+        "secondary_roles":[
+            "mini_tank",
+            "range",
+            "splash"
+        ],
+        "elixir":6,
+        "target_air": false,
+        "type":"troop",
+        "rarity":"legendary",
+        "can_evolve":false,
+        "can_hero":false
+    },
+
+    "Spirit Empress":{
+        "primary_role": "mini_tank",
+        "secondary_roles":[
+            "tank_killer",
+            "flying",
+            "air_target",
+            "range"
+        ],
+        "elixir":6,
+        "target_air": true,
+        "type":"troop",
+        "rarity":"legendary",
+        "can_evolve":false,
+        "can_hero":false
+    },
+
+    "Boss Bandit":{
+        "primary_role": "mini_tank",
+        "secondary_roles":[
+            "win_condition",
+            "bridge_rush"
+        ],
+        "elixir":6,
+        "target_air": false,
+        "type":"champion",
+        "rarity":"champion",
+        "can_evolve":false,
+        "can_hero":true
+    },
+
+    "Royal Recruits":{
+        "primary_role": "mini_tank",
+        "secondary_roles":[
+            "swarm",
+            "tank_killer",
+            "win_condition"
+        ],
+        "elixir":7,
+        "target_air": false,
+        "type":"troop",
+        "rarity":"common",
+        "can_evolve":true,
+        "can_hero":false
+    },
+
+    "Pekka":{
+        "primary_role": "tank_killer",
+        "secondary_roles":[
+            "tank",
+            "win_condition"
+        ],
+        "elixir":7,
+        "target_air": false,
+        "type":"troop",
+        "rarity":"epic",
+        "can_evolve":true,
+        "can_hero":false
+    },
+
+    "Mega Knight":{
+        "primary_role": "splash",
+        "secondary_roles":[
+            "tank",
+            "win_condition"
+        ],
+        "elixir":7,
+        "target_air": false,
+        "type":"troop",
+        "rarity":"legendary",
+        "can_evolve":true,
+        "can_hero":false
+    },
+
+    "Fireball":{
+        "primary_role":"big_spell",
+        "secondary_roles":[
+            "air_target"
+        ],
+        "elixir":4,
+        "target_air": true,
+        "type":"spell",
+        "rarity":"rare",
+        "can_evolve":false,
+        "can_hero":false
+    },
+
+    "Rocket":{
+        "primary_role":"big_spell",
+        "secondary_roles":[
+            "air_target",
+            "win_condition"
+        ],
+        "elixir":6,
+        "target_air": true,
+        "type":"spell",
+        "rarity":"rare",
+        "can_evolve":false,
+        "can_hero":false
+    },
+
+    "Poison":{
+        "primary_role":"big_spell",
+        "secondary_roles":[
+            "air_target"
+        ],
+        "elixir":4,
+        "target_air": true,
+        "type":"spell",
+        "rarity":"epic",
+        "can_evolve":false,
+        "can_hero":false
+    },
+
+    "Lightning":{
+        "primary_role":"big_spell",
+        "secondary_roles":[
+            "air_target",
+            "stun"
+        ],
+        "elixir":6,
+        "target_air": true,
+        "type":"spell",
+        "rarity":"epic",
+        "can_evolve":false,
+        "can_hero":false
+    },
+
+    "Arrows":{
+        "primary_role":"big_spell",
+        "secondary_roles":[
+            "splash",
+            "air_target"
+        ],
+        "elixir":3,
+        "target_air": true,
+        "type":"spell",
+        "rarity":"common",
+        "can_evolve":false,
+        "can_hero":false
+    },
+
+    "Void":{
+        "primary_role":"big_spell",
+        "secondary_roles":[
+            "air_target",
+            "small_spell"
+        ],
+        "elixir":3,
+        "target_air": true,
+        "type":"spell",
+        "rarity":"epic",
+        "can_evolve":false,
+        "can_hero":false
+    },
+
+    "Royal Delivery":{
+        "primary_role":"big_spell",
+        "secondary_roles":[
+            "air_target",
+            "mini_tank"
+        ],
+        "elixir":3,
+        "target_air": true,
+        "type":"spell",
+        "rarity":"common",
+        "can_evolve":false,
+        "can_hero":false
+    },
+
+    "Vines":{
+        "primary_role":"small_spell",
+        "secondary_roles":[
+            "stun",
+            "air_target"
+        ],
+        "elixir":3,
+        "target_air": true,
+        "type":"spell",
+        "rarity":"epic",
+        "can_evolve":false,
+        "can_hero":false
+    },
+
+    "Zap":{
+        "primary_role":"small_spell",
+        "secondary_roles":[
+            "stun",
+            "splash"
+        ],
+        "elixir":2,
+        "target_air": true,
+        "type":"spell",
+        "rarity":"common",
+        "can_evolve":true,
+        "can_hero":false
+    },
+
+    "Snowball":{
+        "primary_role":"small_spell",
+        "secondary_roles":[
+            "stun",
+            "splash"
+        ],
+        "elixir":2,
+        "target_air": true,
+        "type":"spell",
+        "rarity":"common",
+        "can_evolve":true,
+        "can_hero":false
+    },
+
+    "Earthquake":{
+        "primary_role":"small_spell",
+        "secondary_roles":[
+            "splash",
+            "win_condition"
+        ],
+        "elixir":3,
+        "target_air": false,
+        "type":"spell",
+        "rarity":"rare",
+        "can_evolve":false,
+        "can_hero":false
+    },
+
+    "Barbarian Barrel":{
+        "primary_role":"small_spell",
+        "secondary_roles":[
+            "splash",
+            "mini_tank"
+        ],
+        "elixir":2,
+        "target_air": false,
+        "type":"spell",
+        "rarity":"epic",
+        "can_evolve":false,
+        "can_hero":true
+    },
+
+    "Goblin Curse":{
+        "primary_role":"small_spell",
+        "secondary_roles":[
+            "splash",
+            "spawner"
+        ],
+        "elixir":2,
+        "target_air": true,
+        "type":"spell",
+        "rarity":"epic",
+        "can_evolve":false,
+        "can_hero":false
+    },
+
+    "Rage":{
+        "primary_role":"small_spell",
+        "secondary_roles":[
+            "splash"
+        ],
+        "elixir":2,
+        "target_air": true,
+        "type":"spell",
+        "rarity":"epic",
+        "can_evolve":false,
+        "can_hero":false
+    },
+
+    "Log":{
+        "primary_role":"small_spell",
+        "secondary_roles":[
+            "stun",
+            "splash"
+        ],
+        "elixir":2,
+        "target_air": false,
+        "type":"spell",
+        "rarity":"legendary",
+        "can_evolve":false,
+        "can_hero":false
+    },
+
+    "Tornado":{
+        "primary_role":"small_spell",
+        "secondary_roles":[
+            "splash"
+        ],
+        "elixir":2,
+        "target_air": true,
+        "type":"spell",
+        "rarity":"epic",
+        "can_evolve":false,
+        "can_hero":false
+    },
+
+
+
+    "Electro Spirit":{
+        "primary_role":"cycle",
+        "secondary_roles":[
+            "stun",
+            "air_target",
+            "splash"
+        ],
+        "elixir":1,
+        "target_air": true,
+        "type":"troop",
+        "rarity":"common",
+        "can_evolve":false,
+        "can_hero":false
+    },
+
+    "Skeletons":{
+        "primary_role":"cycle",
+        "secondary_roles":[
+            "swarm",
+            "tank_killer"
+        ],
+        "elixir":1,
+        "target_air": false,
+        "type":"troop",
+        "rarity":"common",
+        "can_evolve":true,
+        "can_hero":false
+    },
+
+    "Fire Spirit":{
+        "primary_role":"cycle",
+        "secondary_roles":[
+            "air_target",
+            "splash",
+            "tank_killer"
+        ],
+        "elixir":1,
+        "target_air": true,
+        "type":"troop",
+        "rarity":"common",
+        "can_evolve":false,
+        "can_hero":false
+    },
+
+    "Heal Spirit":{
+        "primary_role":"cycle",
+        "secondary_roles":[
+            "air_target"
+        ],
+        "elixir":1,
+        "target_air": true,
+        "type":"troop",
+        "rarity":"rare",
+        "can_evolve":false,
+        "can_hero":false
+    },
+
+    "Ice Spirit":{
+        "primary_role":"cycle",
+        "secondary_roles":[
+            "stun",
+            "air_target",
+            "splash"
+        ],
+        "elixir":1,
+        "target_air": true,
+        "type":"troop",
+        "rarity":"common",
+        "can_evolve":true,
+        "can_hero":false
+    },
+
+    "Ice Golem":{
+        "primary_role":"cycle",
+        "secondary_roles":[
+            "mini_tank"        
+        ],
+        "elixir":2,
+        "target_air": false,
+        "type":"troop",
+        "rarity":"rare",
+        "can_evolve":false,
+        "can_hero":true
+    },
+
+    "Goblins":{
+        "primary_role":"swarm",
+        "secondary_roles":[
+            "cycle",
+            "tank_killer"
+        ],
+        "elixir":2,
+        "target_air": false,
+        "type":"troop",
+        "rarity":"common",
+        "can_evolve":false,
+        "can_hero":true
+    },
+
+    "Spear Goblins":{
+        "primary_role":"swarm",
+        "secondary_roles":[
+            "cycle",
+            "air_target",
+            "range"
+        ],
+        "elixir":2,
+        "target_air": true,
+        "type":"troop",
+        "rarity":"common",
+        "can_evolve":false,
+        "can_hero":false
+    },
+
+    "Bomber":{
+        "primary_role":"cycle",
+        "secondary_roles":[
+            "splash",
+            "range"
+        ],
+        "elixir":2,
+        "target_air": false,
+        "type":"troop",
+        "rarity":"common",
+        "can_evolve":true,
+        "can_hero":false
+    },
+
+    "Bats":{
+        "primary_role":"swarm",
+        "secondary_roles":[
+            "cycle",
+            "tank_killer",
+            "air_target"
+        ],
+        "elixir":2,
+        "target_air": true,
+        "type":"troop",
+        "rarity":"common",
+        "can_evolve":true,
+        "can_hero":false
+    },
+
+    "Berserker":{
+        "primary_role":"cycle",
+        "secondary_roles":[
+            "mini_tank",
+            "tank_killer"
+        ],
+        "elixir":2,
+        "target_air": false,
+        "type":"troop",
+        "rarity":"common",
+        "can_evolve":false,
+        "can_hero":false
+    },
+
+    "Goblin Gang":{
+        "primary_role":"swarm",
+        "secondary_roles":[
+            "tank_killer",
+            "air_target",
+            "range"
+        ],
+        "elixir":3,
+        "target_air": true,
+        "type":"troop",
+        "rarity":"common",
+        "can_evolve":false,
+        "can_hero":false
+    },
+
+    "Skeleton Army":{
+        "primary_role":"swarm",
+        "secondary_roles":[
+            "tank_killer"
+        ],
+        "elixir": 3,
+        "target_air": false,
+        "type":"troop",
+        "rarity":"epic",
+        "can_evolve":true,
+        "can_hero":false
+    },
+
+    "Guards":{
+        "primary_role":"swarm",
+        "secondary_roles":[
+            "tank_killer"
+        ],
+        "elixir":2,
+        "target_air": false,
+        "type":"troop",
+        "rarity":"epic",
+        "can_evolve":false,
+        "can_hero":false
+    },
+
+    "Minions":{
+        "primary_role":"swarm",
+        "secondary_roles":[
+            "tank_killer",
+            "flying",
+            "air_target"
+        ],
+        "elixir":3,
+        "target_air": true,
+        "type":"troop",
+        "rarity":"common",
+        "can_evolve":false,
+        "can_hero":false
+    },
+
+    "Minion Horde":{
+        "primary_role":"swarm",
+        "secondary_roles":[
+            "tank_killer",
+            "flying",
+            "air_target"
+        ],
+        "elixir":5,
+        "target_air": true,
+        "type":"troop",
+        "rarity":"common",
+        "can_evolve":true,
+        "can_hero":false
+    },
+
+
+
+    "Elixir Collector":{
+        "primary_role":"gimick",
+        "secondary_roles":[
+            "building"
+        ],
+        "elixir":6,
+        "target_air": false,
+        "type":"building",
+        "rarity":"rare",
+        "can_evolve":false,
+        "can_hero":false
+    },
+
+    "Rune Giant":{
+        "primary_role":"gimick",
+        "secondary_roles":[
+            "tank",
+            "win_condition"
+        ],
+        "elixir":4,
+        "target_air": false,
+        "type":"troop",
+        "rarity":"epic",
+        "can_evolve":false,
+        "can_hero":false
+    },
+
+    "Mirror":{
+        "primary_role":"gimick",
+        "secondary_roles":[
+        ],
+        "elixir":8,
+        "target_air": false,
+        "type":"spell",
+        "rarity":"epic",
+        "can_evolve":false,
+        "can_hero":false
+    },
+
+    "Clone":{
+        "primary_role":"gimick",
+        "secondary_roles":[
+            "swarm"
+        ],
+        "elixir":3,
+        "target_air": false,
+        "type":"spell",
+        "rarity":"epic",
+        "can_evolve":false,
+        "can_hero":false
+    },
+
+    "Freeze":{
+        "primary_role":"gimick",
+        "secondary_roles":[
+            "small_spell",
+            "stun"
+        ],
+        "elixir":4,
+        "target_air": true,
+        "type":"spell",
+        "rarity":"epic",
+        "can_evolve":false,
+        "can_hero":false
+    }
+
+}
