@@ -17,6 +17,10 @@ This is a Python command-line tool that connects to the official **Clash Royale 
 - **`python-dotenv`** — keeps the private API key out of source code by loading it from a local `.env` file, which is excluded from version control via `.gitignore`.
 - **A hand-built JSON database containing all 120+ Clash Royale cards and their strategic classifications. (`cards_roles.json`)** — the Clash Royale API doesn't classify cards by strategic role or deck-building fit, so a hand-built JSON "database" was the simplest way to add that missing layer of game knowledge without standing up a real database.
 
+## Development Process
+
+This project was designed and implemented from scratch as a personal learning project. Rather than following a tutorial or copying an existing deck-building algorithm, I incrementally built the system myself — starting from simple API requests and gradually adding features such as role-based deck construction, level normalization, elixir balancing, card classification, and champion restrictions. The final design evolved through multiple iterations of testing, debugging, and refining the underlying logic.
+
 ### Challenges faced
 - Manually researching and classifying every card into primary/secondary roles inside `cards_roles.json`.
 - Designing a deck-building algorithm that balances several competing role requirements (win condition, tank killer, splash, spells, etc.) inside a fixed 8-card limit.
